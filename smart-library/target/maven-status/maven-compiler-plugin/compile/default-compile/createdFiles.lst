@@ -1,0 +1,8 @@
+com\swayam\smartlib\controller\IssuesController.class
+com\swayam\smartlib\controller\BooksController.class
+com\swayam\smartlib\controller\MainController.class
+com\swayam\smartlib\model\Book.class
+com\swayam\smartlib\App.class
+com\swayam\smartlib\model\IssueRecord.class
+com\swayam\smartlib\MainApp.class
+com\swayam\smartlib\model\ReservationRecord.class

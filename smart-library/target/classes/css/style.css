@@ -1,0 +1,86 @@
+/* ---------------- Global UI ---------------- */
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-background-color: #f9f9fb;
+}
+
+/* ---------------- Labels ---------------- */
+.label {
+    -fx-text-fill: #333;
+}
+
+/* ---------------- Buttons ---------------- */
+.button {
+    -fx-background-radius: 6px;
+    -fx-padding: 6 16;
+    -fx-background-color: #4A90E2;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #3c7cc0;
+}
+
+.button:pressed {
+    -fx-background-color: #336699;
+}
+
+/* ---------------- TextFields ---------------- */
+.text-field {
+    -fx-background-radius: 6px;
+    -fx-padding: 6;
+    -fx-background-color: white;
+    -fx-border-color: #ccc;
+    -fx-border-radius: 6px;
+}
+
+.text-field:focused {
+    -fx-border-color: #4A90E2;
+    -fx-background-color: white;
+}
+
+/* ---------------- TableView ---------------- */
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #ddd;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #e9eef6;
+    -fx-background-radius: 8px 8px 0 0;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #333;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell {
+    -fx-cell-size: 38px;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #c7ddf7;
+}
+
+/* ---------------- Sidebar (from main.fxml) ---------------- */
+.sidebar-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #444;
+    -fx-padding: 10 16;
+    -fx-font-size: 14px;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.sidebar-button:hover {
+    -fx-background-color: #dedede;
+}
+
+.sidebar-button:selected {
+    -fx-background-color: #4A90E2;
+    -fx-text-fill: white;
+}

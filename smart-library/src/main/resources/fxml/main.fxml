@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.swayam.smartlib.controller.MainController"
+            fx:id="rootLayout">
+
+    <!-- TOP BAR -->
+    <top>
+        <HBox style="-fx-background-color:#2d2d2d; -fx-padding:15;">
+            <Label text="Smart Library System"
+                   style="-fx-text-fill:white; -fx-font-size:20px; -fx-font-weight:bold;" />
+        </HBox>
+    </top>
+
+    <!-- LEFT SIDEBAR MENU -->
+    <left>
+        <VBox spacing="12" style="-fx-padding:20; -fx-background-color:#efefef; -fx-min-width:220;">
+
+            <Button fx:id="btnDashboard"
+                    text="Dashboard"
+                    prefWidth="180"
+                    style="-fx-font-size:15px;"/>
+
+            <Button fx:id="btnBooks"
+                    text="Books"
+                    prefWidth="180"
+                    style="-fx-font-size:15px;"/>
+
+            <Button fx:id="btnStudents"
+                    text="Students"
+                    prefWidth="180"
+                    style="-fx-font-size:15px;"/>
+
+            <Button fx:id="btnIssues"
+                    text="Issue / Return"
+                    prefWidth="180"
+                    style="-fx-font-size:15px;"/>
+
+            <Button fx:id="btnReservations"
+                    text="Reservations"
+                    prefWidth="180"
+                    style="-fx-font-size:15px;"/>
+
+            <Region VBox.vgrow="ALWAYS"/>
+
+            <Button text="Logout"
+                    style="-fx-background-color:#d9534f; -fx-text-fill:white; -fx-font-size:15px;"
+                    prefWidth="180"/>
+        </VBox>
+    </left>
+
+    <!-- MAIN CONTENT AREA -->
+    <center>
+        <AnchorPane fx:id="contentArea" style="-fx-background-color:white;" />
+    </center>
+
+</BorderPane>

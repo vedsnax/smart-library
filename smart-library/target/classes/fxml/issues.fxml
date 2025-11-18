@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.swayam.smartlib.controller.IssuesController"
+      spacing="15" style="-fx-padding:24;">
+
+    <Label text="Issue / Return Books"
+           style="-fx-font-size:20px; -fx-font-weight:bold;"/>
+
+    <HBox spacing="10">
+        <VBox spacing="8">
+            <Label text="Select Book:"/>
+            <ComboBox fx:id="comboBook" prefWidth="250"/>
+        </VBox>
+
+        <VBox spacing="8">
+            <Label text="Select Student:"/>
+            <ComboBox fx:id="comboStudent" prefWidth="250"/>
+        </VBox>
+
+        <VBox spacing="8" alignment="BOTTOM_LEFT">
+            <Button text="Issue Book" fx:id="btnIssue"
+                    style="-fx-background-color:#4CAF50; -fx-text-fill:white;"/>
+        </VBox>
+    </HBox>
+
+    <TableView fx:id="tblIssues" prefHeight="400">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="60"/>
+            <TableColumn fx:id="colBook" text="Book" prefWidth="200"/>
+            <TableColumn fx:id="colStudent" text="Student" prefWidth="180"/>
+            <TableColumn fx:id="colIssueDate" text="Issued On" prefWidth="120"/>
+            <TableColumn fx:id="colReturnDate" text="Returned On" prefWidth="120"/>
+        </columns>
+    </TableView>
+
+    <Button text="Return Selected Book" fx:id="btnReturn"
+            style="-fx-background-color:#d9534f; -fx-text-fill:white;"
+            prefWidth="180"/>
+
+</VBox>

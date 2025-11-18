@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="15" xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.swayam.smartlib.controller.ReservationsController"
+      style="-fx-padding:20;">
+
+    <Label text="Reservations" style="-fx-font-size:20px; -fx-font-weight:bold;" />
+
+    <HBox spacing="10">
+        <ComboBox fx:id="comboBook" promptText="Select Book" prefWidth="200"/>
+        <ComboBox fx:id="comboStudent" promptText="Select Student" prefWidth="200"/>
+        <Button fx:id="btnAdd" text="Add" />
+        <Button fx:id="btnRemove" text="Remove" />
+    </HBox>
+
+    <TableView fx:id="tblReservations" prefHeight="500">
+
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="60"/>
+            <TableColumn fx:id="colBook" text="Book" prefWidth="220"/>
+            <TableColumn fx:id="colStudent" text="Student" prefWidth="220"/>
+            <TableColumn fx:id="colDate" text="Date" prefWidth="150"/>
+        </columns>
+
+    </TableView>
+
+</VBox>

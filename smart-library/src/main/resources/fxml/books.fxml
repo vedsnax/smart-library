@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.swayam.smartlib.controller.BooksController"
+      spacing="15" style="-fx-padding:24;">
+
+    <HBox spacing="15" alignment="CENTER_LEFT">
+        <Label text="Books Management"
+               style="-fx-font-size:20px; -fx-font-weight:bold;"/>
+
+        <Region HBox.hgrow="ALWAYS"/>
+
+        <TextField fx:id="txtSearch" promptText="Search books..." prefWidth="300"/>
+        <Button text="Add Book" fx:id="btnAdd"
+                style="-fx-background-color:#0275d8; -fx-text-fill:white;"/>
+    </HBox>
+
+    <TableView fx:id="tblBooks" prefHeight="500">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="60"/>
+            <TableColumn fx:id="colTitle" text="Title" prefWidth="220"/>
+            <TableColumn fx:id="colAuthor" text="Author" prefWidth="180"/>
+            <TableColumn fx:id="colCategory" text="Category" prefWidth="150"/>
+            <TableColumn fx:id="colAvailable" text="Available" prefWidth="100"/>
+        </columns>
+    </TableView>
+
+    <HBox spacing="10">
+        <Button text="Edit Book" fx:id="btnEdit"
+                style="-fx-background-color:#5bc0de; -fx-text-fill:white;"/>
+        <Button text="Delete Book" fx:id="btnDelete"
+                style="-fx-background-color:#d9534f; -fx-text-fill:white;"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Label fx:id="lblCount" text="0 items"/>
+    </HBox>
+
+</VBox>
